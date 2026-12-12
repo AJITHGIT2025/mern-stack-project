@@ -1,0 +1,14 @@
+{
+  "name": "chatwave-mern",
+  "version": "1.0.0",
+  "private": true,
+  "description": "CHATWAVE Real-Time Messaging Platform (MERN + Socket.IO)",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "install:all": "npm --prefix server install && npm --prefix client install",
+    "build": "npm --prefix server install --omit=dev && npm --prefix client install --include=dev && npm --prefix client run build",
+    "start": "npm --prefix server start"
+  }
+}
